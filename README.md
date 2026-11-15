@@ -236,6 +236,7 @@ A collection of resources useful for OSINT Investigations on Cryptocurrencies an
 | [Polygonscan](https://polygonscan.com/) | The reference explorer for Polygon PoS |
 | [Basescan](https://basescan.org/) | The reference explorer for Base (Coinbase L2) |
 | [Arbiscan](https://arbiscan.io/) | The reference explorer for Arbitrum One |
+| [Chain.Love](https://linea.chain.love/toolbox/explorers) | Compare Linea Mainnet and Sepolia explorer listings by reported history coverage and supported APIs when choosing a source for historical lookups |
 | [Blockscan](https://blockscan.com/) | Search an address across all the Etherscan-family EVM explorers at once |
 
 ## <img src="https://cryptologos.cc/logos/tron-trx-logo.png" alt="trx" style="width:25px;" width="25" height="25" /> Tron - TRX
