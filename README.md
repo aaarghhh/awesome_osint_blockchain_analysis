@@ -103,6 +103,7 @@ A collection of resources useful for OSINT Investigations on Cryptocurrencies an
 | [MetaMask eth-phishing-detect](https://github.com/MetaMask/eth-phishing-detect) | The phishing domains blocklist used by MetaMask |
 | [SEAL - Security Alliance](https://securityalliance.org/) | Security researchers alliance, SEAL 911 helps during ongoing hacks and drains |
 | [Chainabuse](https://www.chainabuse.com/) | Community scam reports on addresses and domains, multichain |
+| [Solana Rent & Rug Shield](https://rentandrugshield.com/) | Non-custodial Solana 12-Layer live pre-swap rug and honeypot shield (Layer 13 Behavioral & Creator DNA Engine coming soon), Chrome Extension v6.9 MV3, lowest swap/rent fees with 0% free first wallet SOL rent claim, and live terminal ([trade.html](https://rentandrugshield.com/trade.html), [/in/](https://rentandrugshield.com/in/), [/zh/](https://rentandrugshield.com/zh/)) |
 
 ## <img src="https://cryptologos.cc/logos/bitcoin-btc-logo.png" alt="btc" style="width:25px;" width="25" height="25" /> Bitcoin - BTC
 
