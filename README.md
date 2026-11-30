@@ -82,6 +82,7 @@ A collection of resources useful for OSINT Investigations on Cryptocurrencies an
 | [Blockscan](https://blockscan.com/) | Search an address across all the Etherscan-family EVM explorers at once |
 | [OKLink](https://www.oklink.com/) | Multichain explorer with address labels, it supports BTC, ETH, TRON, BSC, Polygon, L2s and many others |
 | [Hopchain](https://hopchain.io/) | Free, no-signup counterparty graph of an address with known-entity labels and scam/sanction flags, plus a Sybil/cluster check for up to 50 addresses. It supports EVM chains, TRON and Solana (no BTC) |
+| [H1DR4 Onchain Crime Registry](https://h1dr4.dev/onchain/registry) | Free public index of reported crypto incidents with searchable case graphs, event timelines and links to supporting records. Search by wallet, transaction, protocol or chain. |
 | [PublicAML](https://publicaml.org) | Free, no-signup AML screening of BTC, ETH, BNB Chain and TRON addresses: risk score, OFAC/EU sanctions status, category and source of funds. Free API available. [Anonymous operator, use as a hint not as evidence] |
 | [Chainalysis](https://www.chainalysis.com/) | Commercial blockchain analytics (Reactor, KYT), the de-facto standard for law enforcement investigations |
 | [Elliptic](https://www.elliptic.co/) | Commercial blockchain analytics and crypto compliance platform (Investigator, Lens, Navigator) |
