@@ -86,6 +86,7 @@ A collection of resources useful for OSINT Investigations on Cryptocurrencies an
 | [Chainalysis](https://www.chainalysis.com/) | Commercial blockchain analytics (Reactor, KYT), the de-facto standard for law enforcement investigations |
 | [Elliptic](https://www.elliptic.co/) | Commercial blockchain analytics and crypto compliance platform (Investigator, Lens, Navigator) |
 | [Merkle Science](https://www.merklescience.com/) | Commercial crypto risk and intelligence platform (Tracker, Compass) |
+| [IMBA Wallet KYT API & MCP](https://api-docs.imbawallet.com/agent) | OpenAPI 3.0.3 and MIT MCP server (`https://github.com/IMBAwallet/agent-mcp`) offering programmatic KYT crypto address risk-screening (`kyt_quote`, `kyt_check`, `kyt_check_get`) across TRON USDT, ETH, and BTC |
 
 ## SANCTIONS AND ADDRESS LABELS
 | Link | Description |
