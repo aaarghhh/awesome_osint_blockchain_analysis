@@ -86,6 +86,7 @@ A collection of resources useful for OSINT Investigations on Cryptocurrencies an
 | [Chainalysis](https://www.chainalysis.com/) | Commercial blockchain analytics (Reactor, KYT), the de-facto standard for law enforcement investigations |
 | [Elliptic](https://www.elliptic.co/) | Commercial blockchain analytics and crypto compliance platform (Investigator, Lens, Navigator) |
 | [Merkle Science](https://www.merklescience.com/) | Commercial crypto risk and intelligence platform (Tracker, Compass) |
+| [UserSearch.com](https://usersearch.com/) | Multi-source OSINT platform with cryptocurrency and identity research, cases and reports; full access requires an account and premium data is paid. |
 
 ## SANCTIONS AND ADDRESS LABELS
 | Link | Description |
