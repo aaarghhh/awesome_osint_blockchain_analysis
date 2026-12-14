@@ -321,6 +321,7 @@ A collection of resources useful for OSINT Investigations on Cryptocurrencies an
 ### SOL Blockchain Databases and Analyzers
 | Link | Description |
 | --- | --- |
+| [AutoCat](https://autocatsol.com) | Free Solana token desk that scores a token from 0 to 100 and shows bundle and sniper X-Ray, holder clusters, dev history and exit liquidity, with no sign-up and no wallet connection |
 | [Chainabuse](https://www.chainabuse.com/) | Report a cryptocurrency hack or scam across multiple blockchains and search addresses and domains to see if they are connected to any fraudulent activity. It supports BTC, ETH, SOL and ADA |
 
 ### SOL Other
