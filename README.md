@@ -95,6 +95,7 @@ A collection of resources useful for OSINT Investigations on Cryptocurrencies an
 | [OpenSanctions](https://www.opensanctions.org/) | Open database of sanctions, PEPs and watchlists, it includes crypto wallets |
 | [eth-labels](https://github.com/dawsbot/eth-labels) | A public dataset of labeled crypto addresses (EVM chains) |
 | [etherscan-labels](https://github.com/brianleect/etherscan-labels) | Full label data dump of the top EVM explorers in JSON/CSV |
+| [Recupero Open Forensics Registries](https://github.com/DONJELESEIN/recupero-open-registries) | CC-BY-4.0 JSON/CSV datasets: 42 issuer-freezable stablecoin contracts vs. 37 non-freezable/custodian traps (incl. BNB Chain BSC-USD), 9 audited exchange LE intake channels, 51-state FBI IC3 crypto stats (2023–2025), and 14 FBI/FTC/CFTC recovery-scam markers |
 
 ## SCAM AND PHISHING BLACKLISTS
 | Link | Description |
