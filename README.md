@@ -390,6 +390,7 @@ A collection of resources useful for OSINT Investigations on Cryptocurrencies an
 | [LayerZero Scan](https://layerzeroscan.com/) | Explorer for LayerZero cross-chain messages, useful to follow funds bridged through Stargate and other OApps |
 | [Wormholescan](https://wormholescan.io/) | Explorer for Wormhole bridge transfers (EVM, Solana, Sui ...) |
 | [Axelarscan](https://axelarscan.io/) | Explorer for Axelar cross-chain transfers |
+| [Bitpont](https://www.bitpont.com/track/) | Trace LI.FI and deBridge transfers by source transaction hash or Solana signature and check the destination credit on supported routes |
 
 ## SMARTCONTRACTS
 | Tool | Description |
