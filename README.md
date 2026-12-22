@@ -228,6 +228,7 @@ A collection of resources useful for OSINT Investigations on Cryptocurrencies an
 | [Cielo](https://app.cielo.finance/) | A tool for tracking and monitoring EVM wallets |
 | [Phalcon Explorer](https://blocksec.com/phalcon/explorer) | Transaction analysis by BlockSec: fund flows, call traces and balance changes, very useful for hacks and exploits |
 | [Tenderly](https://tenderly.co/) | Transaction debugger and simulator, it shows the full execution trace of an EVM transaction |
+- [TxGuard](https://github.com/idioma/txguard) - Open-source pre-sign transaction simulator, token honeypot/sell-tax analyzer, EIP-1167 clone & proxy inspector, and EIP-712/ERC-4337/EIP-7702 drainer detector across 10 EVM chains + Solana.
 
 ## OTHER EVM CHAINS
 | Link | Description |
