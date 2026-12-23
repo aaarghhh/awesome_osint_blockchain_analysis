@@ -381,6 +381,7 @@ A collection of resources useful for OSINT Investigations on Cryptocurrencies an
 | [Dogechain](https://dogechain.com/) | Dogecoin block explorer |
 | [XRPSCAN](https://xrpscan.com/) | XRP Ledger explorer with account names and labels |
 | [Blockchair](https://blockchair.com/) | It also supports Litecoin, Dogecoin and XRP |
+| [UMIQO Explorer](https://umiqo.technology/explorer/) | Look up public UMIQ transfers by transaction hash, address or block height on the UMIQO blockchain. |
 
 ## CROSS-CHAIN AND BRIDGE EXPLORERS
 | Link | Description |
