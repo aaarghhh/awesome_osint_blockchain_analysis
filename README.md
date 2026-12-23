@@ -171,6 +171,7 @@ A collection of resources useful for OSINT Investigations on Cryptocurrencies an
 | [GraphSense Maltego Transform](https://github.com/INTERPOL-Innovation-Centre/GraphSense-Maltego-transform) | A Maltego transform which leverages the power of GraphSense for Crypto investigations |
 | [Mempool Space](https://mempool.space/) | A graphical dashboard to analyze the history of block congestion, fees, lightning network and mining activities |
 | [Amboss](https://amboss.space/) | Lightning Network explorer, useful to profile nodes, aliases and channels |
+| [Mooncatcher Wire](https://www.mooncatcherwire.com/) | Free live crypto news wire ranked by market impact with search, topic pages, daily AI digest, trading Signals, and a keyless MCP server |
 | [1ML](https://1ml.com/) | Lightning Network search and analysis engine, nodes are searchable by alias and IP |
 
 ## <img src="https://cryptologos.cc/logos/ethereum-eth-logo.png" alt="eth" style="width:25px;" width="25" height="25" /> Ethereum - ETH
