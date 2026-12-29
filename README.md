@@ -225,7 +225,7 @@ A collection of resources useful for OSINT Investigations on Cryptocurrencies an
 | [GraphSense Maltego Transform](https://github.com/INTERPOL-Innovation-Centre/GraphSense-Maltego-transform) | A Maltego transform which leverages the power of GraphSense for Crypto investigations |
 | [Etherscan Transforms for Maltego](https://www.maltego.com/transform-hub/etherscan/) | The official Etherscan transform for Maltego |
 | [Demixing Tornado cash bot](https://flipsidecrypto.xyz/AMLBot/demixin-eth-for-tornadocash-JCcIiS) | Tool for demixing transactions made using Tornado cash (updated weekly) |
-| [Cielo](https://app.cielo.finance/) | A tool for tracking and monitoring EVM wallets |
+| [Drops Bot](https://dropstab.com/products/drops-bot) | Telegram bot for tracking wallets and sending alerts on EVM chains, Solana, Tron and TON |
 | [Phalcon Explorer](https://blocksec.com/phalcon/explorer) | Transaction analysis by BlockSec: fund flows, call traces and balance changes, very useful for hacks and exploits |
 | [Tenderly](https://tenderly.co/) | Transaction debugger and simulator, it shows the full execution trace of an EVM transaction |
 
