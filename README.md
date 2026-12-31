@@ -257,6 +257,7 @@ A collection of resources useful for OSINT Investigations on Cryptocurrencies an
 | --- | --- |
 | [MistTrack](https://misttrack.io/) | AML tracing and risk detection with address labels, it supports TRON and USDT-TRC20 flows |
 | [Chainabuse](https://www.chainabuse.com/) | Community scam reports, it supports TRON addresses |
+| [QuSou Safety Lookup](https://qusou.app/en/safety) | Free no-login public Telegram OSINT lookup for TRON/TRC20, EVM, and BTC wallet addresses across 89.5M+ indexed public posts, surfacing coordinated spam-flood mentions and linked handles |
 
 ### TRX API
 | Req | Description |
